@@ -117,7 +117,7 @@
   <!-- articles:start (blog/ の npm run build が自動更新。手で編集しない) -->
   <url>
     <loc>https://ministud.pro/articles/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -140,6 +140,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ministud.pro/articles/category/university.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ministud.pro/articles/category/guide.html</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -150,6 +156,12 @@
     <lastmod>2026-10-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ministud.pro/articles/fitch-moodys-higher-ed-2027-outlook.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ministud.pro/articles/australia-onshore-visa-fee-hike.html</loc>
