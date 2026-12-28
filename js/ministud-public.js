@@ -48,6 +48,27 @@
         });
     });
 
+    // スマホ下部の追従 CTA。ヒーローのボタンが見えなくなってから、最後の CTA が見えるまでだけ出す。
+    var stickyCta = document.querySelector('.ms-sticky-cta');
+    var heroActions = document.querySelector('.ms-hero-actions');
+    var finalSection = document.querySelector('.ms-final');
+
+    if (stickyCta && heroActions && finalSection) {
+        stickyCta.hidden = false;
+        var ticking = false;
+        var updateStickyCta = function () {
+            ticking = false;
+            var pastHero = heroActions.getBoundingClientRect().bottom < 0;
+            var beforeFinal = finalSection.getBoundingClientRect().top > window.innerHeight;
+            stickyCta.classList.toggle('visible', pastHero && beforeFinal);
+        };
+        window.addEventListener('scroll', function () {
+            if (!ticking) { ticking = true; window.requestAnimationFrame(updateStickyCta); }
+        }, { passive: true });
+        window.addEventListener('resize', updateStickyCta);
+        updateStickyCta();
+    }
+
     // 学習アプリ（Academy）への導線。流入元（UTM）と紹介コード（?ref=）をアプリへ引き継ぐ。
     // アプリの /signup・/login は ?ref= を読み取り、登録時に紹介者へ紐づける。
     var APP_ORIGIN = 'https://ministud-academy-671080863342.asia-northeast1.run.app';
