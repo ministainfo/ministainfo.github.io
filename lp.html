@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ja" data-v="abroad">
+<head>
+<meta charset="utf-8">
+<title>MINISTUD｜無料の入塾テストから始める海外大学受験・SAT対策</title>
+<meta name="description" content="入塾テストで現在地を測り、志望校から逆算した学習計画を自動でつくります。入会金なし・カード登録なし。月額6,980円（税込）。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073f34">
+<!-- 広告専用ページ。検索には出さない（トップと内容が重なるため）。sitemap にも載せない。 -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="MINISTUD｜海外大学受験を、今日から。">
+<meta property="og:description" content="無料の入塾テストで現在地を測り、志望校から逆算。入会金なし・カード登録なし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ministud.pro/lp.html">
+<meta property="og:image" content="https://ministud.pro/images/og/ministud-og.jpg">
+<link rel="shortcut icon" href="images/logo/favicon.png" type="image/x-icon">
+<script>
+// 広告に合わせて冒頭を切り替える: lp.html?v=sat / ?v=parent / 指定なし（海外大学受験）
+(function () {
+  var v = new URLSearchParams(location.search).get('v');
+  if (v === 'sat' || v === 'parent') document.documentElement.setAttribute('data-v', v);
+}());
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0L9Q2P3K74"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+// この GA4 タグは js の時点で自動起動し、後ろの config の中身を無視する。ドメイン連携は js より前に set で渡す
+gtag('set', 'linker', { domains: ['ministud.pro', 'ministud-academy-671080863342.asia-northeast1.run.app'] });
+gtag('js', new Date());
+gtag('config', 'G-0L9Q2P3K74');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/ministud-lp.css">
+</head>
+<body>
+<div class="lp">
+
+<header class="lp-top">
+  <img src="images/logo/logo.png" alt="MINISTUD" width="148" height="26">
+  <a class="lp-login" href="https://ministud-academy-671080863342.asia-northeast1.run.app/login">ログイン</a>
+</header>
+
+<main>
+<section class="lp-hero">
+  <div class="lp-wrap lp-hero-grid">
+    <div class="lp-hero-copy">
+      <h1>
+        <span class="for-abroad"><span>いまの実力から、</span><span>行きたい大学まで。</span></span>
+        <span class="for-sat"><span>SATの解き方を、</span><span>1本に1つずつ。</span></span>
+        <span class="for-parent"><span>海外大学受験の</span><span>進み具合が、</span><span>親にも見える。</span></span>
+      </h1>
+      <p class="lp-lead for-abroad">無料の入塾テストで現在地を測り、志望校から逆算。学習計画を自動でつくり、毎日の「今日やる1本」まで決めます。中高生のためのオンライン学習です。</p>
+      <p class="lp-lead for-sat">Digital SATの講義は、1本5分前後で論点は1つだけ。無料の入塾テストの結果と志望校から、あなたに必要な講義を順番に並べます。</p>
+      <p class="lp-lead for-parent">学習時間、講義の進み方、次にやること。お子さまの状況を保護者用の画面で確認できます。まずは無料の入塾テストから。</p>
+      <div class="ms-hero-actions">
+        <a class="lp-btn" href="https://ministud-academy-671080863342.asia-northeast1.run.app/signup?next=/placement">無料で入塾テストを受ける</a>
+        <p class="lp-terms">入会金なし・カード登録なし。氏名、メール、パスワードで登録できます。</p>
+      </div>
+    </div>
+
+    <div class="lp-quiz for-quiz" id="quiz">
+      <p class="lp-quiz-head"><strong>まず1問、解いてみてください。</strong><span>講義「接続語は、関係を先に言ってから選ぶ」より</span></p>
+      <div lang="en">
+        <p class="lp-passage">Honeybees cannot see the color red. <span class="lp-blank" id="blank"><span class="lp-sr">(blank)</span></span>, flowers that rely on bees for pollination are rarely pure red.</p>
+        <p class="lp-stem">Which choice completes the text with the most logical transition?</p>
+        <div class="lp-choices">
+          <button type="button" data-k="A"><b>A</b><span>For example</span></button>
+          <button type="button" data-k="B"><b>B</b><span>However</span></button>
+          <button type="button" data-k="C"><b>C</b><span>As a result</span></button>
+          <button type="button" data-k="D"><b>D</b><span>Similarly</span></button>
+        </div>
+      </div>
+      <div class="lp-result" id="result" role="status"></div>
+    </div>
+
+    <figure class="lp-shot for-parent">
+      <img src="images/lp/parent.webp" width="740" height="1438" alt="保護者用の画面。今週の学習1時間19分、講義の完了1本、次のおすすめの講義、学習が遅れているという通知が表示されている" loading="lazy">
+      <figcaption>保護者用の実際の画面（デモデータ）</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="lp-facts" aria-label="MINISTUDの概要">
+  <dl class="lp-wrap">
+    <div><dt>講義</dt><dd><b>631</b>本<small>中1から高3まで。1本5分前後</small></dd></div>
+    <div><dt>志望校データ</dt><dd><b>1,075</b>校<small>北米・英国・豪州・アジアなど</small></dd></div>
+    <div><dt>月額</dt><dd><b>6,980</b>円<small>税込。入会金なし、いつでも解約可</small></dd></div>
+  </dl>
+</section>
+
+<section class="lp-sec">
+  <div class="lp-wrap">
+    <h2>登録したその日に、<br>やることが決まります。</h2>
+    <div class="lp-flow">
+      <article>
+        <div class="lp-flow-copy">
+          <h3>入塾テストで、いまのクラスが分かる</h3>
+          <p>学年別に12〜15問。結果から4段階のクラスを判定します。志望校を選ぶと、そこまでの差と、必要な勉強時間の目安が出ます。</p>
+        </div>
+        <div class="lp-crop"><img src="images/lp/goal.webp" width="740" height="1428" loading="lazy" alt="クラスと志望校の比較画面。AdvancedクラスとStanfordの間は「あと1クラス」、必要勉強時間100時間と表示されている"></div>
+      </article>
+      <article>
+        <div class="lp-flow-copy">
+          <h3>出願までの週数から、計画ができる</h3>
+          <p>必要な講義だけを選び、週に何本進めればよいかまで計算します。志望校が決まっていなくても始められます。</p>
+        </div>
+        <div class="lp-crop"><img src="images/lp/plan.webp" width="740" height="802" loading="lazy" alt="学習ペースの画面。週6本、約48週間で一巡、残り285本と表示されている"></div>
+      </article>
+      <article>
+        <div class="lp-flow-copy">
+          <h3>あとは、今週の講義を上から</h3>
+          <p>何から手をつけるか迷う時間をなくします。途中で止めても、次は続きから再開できます。</p>
+        </div>
+        <div class="lp-crop"><img src="images/lp/week.webp" width="780" height="1045" loading="lazy" alt="今週の6本の一覧画面。講義のタイトルと所要時間が順番に並んでいる"></div>
+      </article>
+    </div>
+    <p class="lp-note">実際のアプリ画面です（デモデータ）。時間や週数は計画用の目安で、合否を示すものではありません。</p>
+  </div>
+</section>
+
+<section class="lp-sec lp-lecture">
+  <div class="lp-wrap lp-lecture-grid">
+    <div>
+      <h2>答えの解説ではなく、<br>選ぶ前の手順を教えます。</h2>
+      <p>和訳して選択肢を当てはめると、どれも正しく見えることがあります。MINISTUDの講義は、選択肢を見る前に何を考えるかを、1本に1つずつ扱います。</p>
+      <p>英語が苦手な人には、語順やbe動詞から始める「英語のきほん」60本。数学は、解く手順を1つずつ示します。</p>
+      <p>講義のあとは、演習で弱点を確認。エッセイ、面接、出願の締切管理まで同じアプリで続けられます。</p>
+    </div>
+    <div class="lp-slides">
+      <img src="images/lp/slide-steps.webp" width="1280" height="720" loading="lazy" alt="講義の画面「選択肢を見る前の3ステップ」。空所の前を一言に縮める、空所の後ろを一言に縮める、関係を言って仲間の語を選ぶ">
+      <img src="images/lp/slide-question.webp" width="800" height="450" loading="lazy" alt="講義の画面。問題の誤答を順番に消し、正解のAs a resultを示している">
+    </div>
+  </div>
+</section>
+
+<section class="lp-sec lp-parents">
+  <div class="lp-wrap lp-parents-grid">
+    <figure class="lp-crop not-parent">
+      <img src="images/lp/parent.webp" width="740" height="1438" loading="lazy" alt="保護者用の画面。今週の学習1時間19分と、学習が遅れているという通知が表示されている">
+    </figure>
+    <div>
+      <h2>遅れているときは、<br>遅れていると伝えます。</h2>
+      <p>保護者用の画面には、良い数字だけでなく、予定からの遅れや成績の低下も表示します。「勉強したの？」と聞く前に、状況が分かります。</p>
+      <ul>
+        <li>今週の学習時間と、講義・課題の進み方</li>
+        <li>週ごと、月ごとのレポート</li>
+        <li>次に取り組む内容と、力を入れる分野</li>
+      </ul>
+      <p class="lp-note">保護者用のアカウントは、お子さまの登録後にマイページから発行できます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="lp-sec" id="price">
+  <div class="lp-wrap">
+    <h2>無料で始めて、<br>続けるかはあとで決める。</h2>
+    <div class="lp-plans">
+      <article>
+        <h3>無料</h3>
+        <p class="lp-yen"><b>0</b>円</p>
+        <ul>
+          <li>入塾テストとクラス判定</li>
+          <li>志望校の設定と必要な勉強時間の試算</li>
+          <li>毎日のカリキュラム（登録から7日間）</li>
+        </ul>
+        <p>カードを登録しないので、7日を過ぎても自動で課金されることはありません。</p>
+      </article>
+      <article class="lp-main-plan">
+        <h3>月額プラン</h3>
+        <p class="lp-yen"><b>6,980</b>円<small>税込／月</small></p>
+        <ul>
+          <li>すべての講義</li>
+          <li>SAT演習・模試・弱点分析</li>
+          <li>エッセイと面接のフィードバック</li>
+          <li>出願管理と保護者用の画面</li>
+        </ul>
+        <p>年額プランは69,800円（税込）。月額12か月分より13,960円安くなります。</p>
+      </article>
+    </div>
+    <p class="lp-note">有料プランは、解約するまで自動で更新されます。解約はいつでもでき、支払い済みの期間の終わりまで使えます。日割りの返金はありません。塾長による添削（1本10,000円）などのオプションは別料金です。</p>
+  </div>
+</section>
+
+<section class="lp-sec lp-faq">
+  <div class="lp-wrap lp-faq-grid">
+    <h2>よくある質問</h2>
+    <div>
+      <details><summary>志望校が決まっていません</summary><p>大丈夫です。入塾テストは志望校なしで受けられます。登録後に、20問の興味診断から向いている分野と候補の大学を探せます。</p></details>
+      <details><summary>英語に自信がなくても始められますか</summary><p>はい。入塾テストの結果に合わせて、語順や時制などの基礎から始められます。</p></details>
+      <details><summary>中学生でも使えますか</summary><p>はい。入塾テストは中学1年から既卒まで、学年別に用意しています。</p></details>
+      <details><summary>面談や説明会はありますか</summary><p>参加は必要ありません。登録、学習、支払い、解約まで、すべてWebでできます。</p></details>
+      <details><summary>先生に直接見てもらえますか</summary><p>月額プランのフィードバックはアプリによる自動のものです。人による指導は、塾長の添削（1本10,000円）と塾長相談パック（10通19,800円）を必要なときに追加できます。</p></details>
+      <details><summary>合格やスコアの保証はありますか</summary><p>ありません。画面に出る勉強時間やスコアは、計画を立てるための目安です。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="ms-final lp-final">
+  <div class="lp-wrap">
+    <h2>まず、いまの位置を<br>知るところから。</h2>
+    <a class="lp-btn" href="https://ministud-academy-671080863342.asia-northeast1.run.app/signup?next=/placement">無料で入塾テストを受ける</a>
+    <p class="lp-terms">入会金なし・カード登録なし。未成年の方は、保護者の同意を得て登録してください。</p>
+  </div>
+</section>
+</main>
+
+<footer class="lp-foot">
+  <div class="lp-wrap">
+    <nav aria-label="会社情報">
+      <a href="about2.html">MINISTUDについて・講師</a>
+      <a href="contact.html">お問い合わせ</a>
+      <a href="https://ministud-academy-671080863342.asia-northeast1.run.app/tokushoho">特定商取引法に基づく表記</a>
+      <a href="terms.html">利用規約</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <p>© 2026 MINISTUD Inc.　SATはCollege Boardの登録商標です。当サービスはCollege Boardと提携しておらず、問題はすべてオリジナルです。</p>
+  </div>
+</footer>
+
+<div class="ms-sticky-cta" hidden>
+  <a class="lp-btn" href="https://ministud-academy-671080863342.asia-northeast1.run.app/signup?next=/placement">無料で入塾テストを受ける</a>
+</div>
+</div>
+
+<script src="js/ministud-public.js"></script>
+<script src="js/ministud-lp.js"></script>
+</body>
+</html>
